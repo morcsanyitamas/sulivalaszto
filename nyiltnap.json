@@ -1,6 +1,6 @@
 {
  "v": 1,
- "gen": "2026-11-29T08:59:08.556Z",
+ "gen": "2026-11-29T13:29:31.328Z",
  "s": {
   "c01": {
    "st": "aktiv",
@@ -62,7 +62,8 @@
     "https://csoma.edu.hu/leendo-elsosoknek-szervezett-10-12-i-nyilt-nap-programja/",
     "https://csoma.edu.hu/kozponti-felvetelivel-kapcsolatos-informaciok/"
    ],
-   "okAt": "2026-11-29"
+   "okAt": "2026-11-29",
+   "stale": "UND_ERR_CONNECT_TIMEOUT"
   },
   "c05": {
    "st": "aktiv",
@@ -113,7 +114,8 @@
    "rel": [
     "https://diadal.hu/elsosoknek/"
    ],
-   "okAt": "2026-11-29"
+   "okAt": "2026-11-29",
+   "stale": "UND_ERR_CONNECT_TIMEOUT"
   },
   "c07": {
    "st": "aktiv",
@@ -125,12 +127,13 @@
     "https://sugarsuli.edu.hu/beiratkozas/beiskolazasi-korzetunk/",
     "https://sugarsuli.edu.hu/beiratkozas/leendo-elsosoknek/"
    ],
-   "okAt": "2026-11-29"
+   "okAt": "2026-11-29",
+   "stale": "UND_ERR_CONNECT_TIMEOUT"
   },
   "c08": {
    "st": "aktiv",
    "url": "https://ujlak.com/",
-   "pages": 6,
+   "pages": 5,
    "hits": [],
    "rel": [
     "https://ujlak.com/cikk/felhivas-a-tankotelesse-valo-gyermekek-iskolai-beiratasara",
@@ -142,7 +145,7 @@
   "c09": {
    "st": "aktiv",
    "url": "https://jokaim.edu.hu/",
-   "pages": 5,
+   "pages": 4,
    "hits": [
     {
      "date": "2027-01-13",
@@ -161,11 +164,9 @@
    ],
    "rel": [
     "https://jokaim.edu.hu/beiratkozoknak",
-    "https://jokaim.edu.hu/cikk/nyilt-nap-a-rendorsegen",
-    "https://jokaim.edu.hu/programok"
+    "https://jokaim.edu.hu/cikk-keres.html?k=H%C3%ADrek"
    ],
-   "okAt": "2026-11-28",
-   "stale": "HTTP 429"
+   "okAt": "2026-11-29"
   },
   "c10": {
    "st": "aktiv",
@@ -181,7 +182,8 @@
    "pages": 1,
    "hits": [],
    "rel": [],
-   "okAt": "2026-11-29"
+   "okAt": "2026-11-29",
+   "stale": "UND_ERR_CONNECT_TIMEOUT"
   },
   "c20": {
    "st": "aktiv",
@@ -203,7 +205,8 @@
    "rel": [
     "https://cinkota23.edu.hu/aktualis.htm"
    ],
-   "okAt": "2026-11-29"
+   "okAt": "2026-11-29",
+   "stale": "UND_ERR_CONNECT_TIMEOUT"
   },
   "c22": {
    "st": "aktiv",
@@ -225,7 +228,8 @@
     "https://www.hermanbp.edu.hu/beiratkozasi-informaciok/",
     "https://www.hermanbp.edu.hu/foglalkozasok-leendo-elsosoknek/"
    ],
-   "okAt": "2026-11-29"
+   "okAt": "2026-11-29",
+   "stale": "UND_ERR_CONNECT_TIMEOUT"
   },
   "c24": {
    "st": "aktiv",
@@ -271,7 +275,8 @@
    "pages": 9,
    "hits": [],
    "rel": [],
-   "okAt": "2026-11-29"
+   "okAt": "2026-11-29",
+   "stale": "UND_ERR_CONNECT_TIMEOUT"
   },
   "c29": {
    "st": "aktiv",
@@ -327,7 +332,8 @@
     "https://www.neriiskola.hu/category/hirek/",
     "https://www.neriiskola.hu/category/okoiskolai-hirek/"
    ],
-   "okAt": "2026-11-29"
+   "okAt": "2026-11-29",
+   "stale": "UND_ERR_CONNECT_TIMEOUT"
   },
   "c32": {
    "st": "js",
@@ -363,7 +369,8 @@
    "pages": 2,
    "hits": [],
    "rel": [],
-   "okAt": "2026-11-29"
+   "okAt": "2026-11-29",
+   "stale": "UND_ERR_CONNECT_TIMEOUT"
   },
   "c35": {
    "st": "aktiv",
@@ -471,7 +478,8 @@
     "https://fekete-bp10.edu.hu/esemeny/alsos-nyiltnap/",
     "https://fekete-bp10.edu.hu/esemeny/felsos-nyiltnap/"
    ],
-   "okAt": "2026-11-29"
+   "okAt": "2026-11-29",
+   "stale": "UND_ERR_CONNECT_TIMEOUT"
   },
   "c43": {
    "st": "aktiv",
@@ -510,7 +518,8 @@
     "https://harmat88.hu/nyilt-orak-also-tagozatos-tanuloink-szulei-reszere/",
     "https://harmat88.hu/hirek/"
    ],
-   "okAt": "2026-11-29"
+   "okAt": "2026-11-29",
+   "stale": "UND_ERR_CONNECT_TIMEOUT"
   },
   "c45": {
    "st": "aktiv",
@@ -607,7 +616,8 @@
     "https://szervatiusz.edu.hu/index.php/en-us/leendo-elsosoeknek-en-us/aktualis",
     "https://szervatiusz.edu.hu/index.php/en-us/leendo-elsosoeknek-en-us/igenyfelmero-lap"
    ],
-   "okAt": "2026-11-29"
+   "okAt": "2026-11-29",
+   "stale": "UND_ERR_CONNECT_TIMEOUT"
   },
   "c50": {
    "st": "aktiv",
