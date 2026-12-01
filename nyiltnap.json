@@ -1,6 +1,6 @@
 {
  "v": 1,
- "gen": "2026-12-01T08:20:19.620Z",
+ "gen": "2026-12-01T22:46:20.752Z",
  "s": {
   "c01": {
    "st": "aktiv",
@@ -130,12 +130,12 @@
   "c08": {
    "st": "aktiv",
    "url": "https://ujlak.com/",
-   "pages": 6,
+   "pages": 5,
    "hits": [],
    "rel": [
     "https://ujlak.com/cikk/felhivas-a-tankotelesse-valo-gyermekek-iskolai-beiratasara",
     "https://ujlak.com/oko-programok",
-    "https://ujlak.com/cikk/allashirdetes"
+    "https://ujlak.com/cikk-keres.html?k=%C3%96ko+programok"
    ],
    "okAt": "2026-12-01"
   },
@@ -143,14 +143,28 @@
    "st": "aktiv",
    "url": "https://jokaim.edu.hu/",
    "pages": 4,
-   "hits": [],
-   "rel": [
-    "https://jokaim.edu.hu/cikk/nyilt-nap-a-rendorsegen",
-    "https://jokaim.edu.hu/programok",
-    "https://jokaim.edu.hu/cikk-keres.html?k=Programok"
+   "hits": [
+    {
+     "date": "2027-01-13",
+     "time": null,
+     "text": "…zetésével: Bartalné Bors Erzsébet Brunnerné Rívó Magdolna Kissné Tóth Zita Melinda Iskolakóstolgató 2027. január13-tól 3 alkalommal „Iskolakóstolgató” foglalkozást szervezünk iskolánkba készülő nagycsoportos óvodásoknak! Február 3-án szülői értekezletet…",
+     "url": "https://jokaim.edu.hu/beiratkozoknak",
+     "found": "2026-12-01"
+    },
+    {
+     "date": "2027-02-03",
+     "time": null,
+     "text": "…alkalommal „Iskolakóstolgató” foglalkozást szervezünk iskolánkba készülő nagycsoportos óvodásoknak! Február 3-án szülői értekezletet tartunk, gyermekfelügyeletet nem tudunk biztosítani. Jelentkezéshez kérjük kitölteni a regisztrációs lapot , melyen…",
+     "url": "https://jokaim.edu.hu/beiratkozoknak",
+     "found": "2026-12-01"
+    }
    ],
-   "okAt": "2026-11-30",
-   "stale": "HTTP 429"
+   "rel": [
+    "https://jokaim.edu.hu/beiratkozoknak",
+    "https://jokaim.edu.hu/cikk/nyilt-nap-a-rendorsegen",
+    "https://jokaim.edu.hu/cikk-keres.html?k=H%C3%ADrek"
+   ],
+   "okAt": "2026-12-01"
   },
   "c10": {
    "st": "aktiv",
@@ -322,7 +336,8 @@
     "https://www.neriiskola.hu/category/okoiskolai-hirek/",
     "https://www.neriiskola.hu/category/hirek/"
    ],
-   "okAt": "2026-12-01"
+   "okAt": "2026-12-01",
+   "stale": "UND_ERR_CONNECT_TIMEOUT"
   },
   "c32": {
    "st": "js",
@@ -430,7 +445,7 @@
   "c42": {
    "st": "aktiv",
    "url": "https://fekete-bp10.edu.hu/",
-   "pages": 7,
+   "pages": 8,
    "hits": [
     {
      "date": "2026-12-09",
@@ -471,10 +486,9 @@
    "rel": [
     "https://fekete-bp10.edu.hu/leendo-elsosoknek/",
     "https://fekete-bp10.edu.hu/esemeny/alsos-nyiltnap/",
-    "https://fekete-bp10.edu.hu/esemeny/felsos-nyiltnap/"
+    "https://fekete-bp10.edu.hu/esemeny/gasztvital-szuloi-kostolas/"
    ],
-   "okAt": "2026-11-30",
-   "stale": "időtúllépés"
+   "okAt": "2026-12-01"
   },
   "c43": {
    "st": "aktiv",
@@ -483,10 +497,24 @@
    "hits": [
     {
      "date": "2026-12-01",
+     "time": "16:34",
+     "text": "…sek Kapcsolat Alapítvány f ▶ K Pályázati felhívás Kémia – bármely szakos tanár munkakör betöltésére 2026-12-01 - 16:34 Iskolakóstolgató 2026-11-23 - 09:05 Tájékoztatás a munkaterv változásáról 2026-11-20 - 15:33 Összes hír → Események → KAPCSOLAT Elé…",
+     "url": "https://www.szechenyibp10.hu/2026/11/iskolakostolgato/",
+     "found": "2026-12-01"
+    },
+    {
+     "date": "2026-12-01",
+     "time": "16:43",
+     "text": "…oads/2026/11/Kobanyai_Szechenyi_Istvan_Altalanos_Iskola-logo.svg Adminisztrátor 2026-12-01 16:34:54 2026-12-01 16:43:12 Pályázati felhívás Kémia – bármely szakos tanár munkakör betöltésére Iskolakóstolgató Kiemelt hírek 2026-12-01 https://www.szechen…",
+     "url": "https://www.szechenyibp10.hu/hirek/",
+     "found": "2026-12-01"
+    },
+    {
+     "date": "2026-12-04",
      "time": null,
-     "text": "…ek Kapcsolat Alapítvány Kőbányai Széchenyi István Általános Iskola Jelentkezés központi felvételire 2026.12.01. Aktuális Iskolakóstolgató Kiemelt hírek https://www.szechenyibp10.hu/wp-content/uploads/2026/11/plakat.png 791 528 Adminisztrátor https://…",
+     "text": "…ran ismételt kérdések Kapcsolat Alapítvány Kőbányai Széchenyi István Általános Iskola DÖK (mikulás) 2026.12.04. Aktuális Iskolakóstolgató Kiemelt hírek https://www.szechenyibp10.hu/wp-content/uploads/2026/11/plakat.png 791 528 Adminisztrátor https://…",
      "url": "https://www.szechenyibp10.hu/",
-     "found": "2026-11-24"
+     "found": "2026-12-01"
     },
     {
      "date": "2026-12-12",
