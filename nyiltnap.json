@@ -1,6 +1,6 @@
 {
  "v": 1,
- "gen": "2026-12-04T05:19:15.548Z",
+ "gen": "2026-12-04T07:36:29.224Z",
  "s": {
   "c01": {
    "st": "aktiv",
@@ -123,7 +123,7 @@
   "c08": {
    "st": "aktiv",
    "url": "https://ujlak.com/",
-   "pages": 5,
+   "pages": 6,
    "hits": [],
    "rel": [
     "https://ujlak.com/cikk/felhivas-a-tankotelesse-valo-gyermekek-iskolai-beiratasara",
@@ -157,7 +157,8 @@
     "https://jokaim.edu.hu/cikk/nyilt-nap-a-rendorsegen",
     "https://jokaim.edu.hu/programok"
    ],
-   "okAt": "2026-12-04"
+   "okAt": "2026-12-04",
+   "stale": "HTTP 429"
   },
   "c10": {
    "st": "aktiv",
@@ -178,12 +179,12 @@
   "c20": {
    "st": "aktiv",
    "url": "https://bekecs78.hu/",
-   "pages": 8,
+   "pages": 4,
    "hits": [],
    "rel": [
     "https://bekecs78.hu/index.php/beiratkozas/",
-    "https://bekecs78.hu/index.php/tovabbtanulas/felveteli-tajekoztato-8-evfolyam/",
-    "https://bekecs78.hu/index.php/2026/11/11/aranykaland-iskolaismerkedo-foglalkozasok/"
+    "https://bekecs78.hu/index.php/2026/11/11/aranykaland-iskolaismerkedo-foglalkozasok/",
+    "https://bekecs78.hu/index.php/aktualis-tanev/"
    ],
    "okAt": "2026-12-04"
   },
@@ -322,7 +323,7 @@
     "https://www.neriiskola.hu/category/hirek/"
    ],
    "okAt": "2026-12-03",
-   "stale": "UND_ERR_CONNECT_TIMEOUT"
+   "stale": "időtúllépés"
   },
   "c32": {
    "st": "js",
@@ -483,14 +484,14 @@
     {
      "date": "2026-12-04",
      "time": null,
-     "text": "…ran ismételt kérdések Kapcsolat Alapítvány Kőbányai Széchenyi István Általános Iskola DÖK (mikulás) 2026.12.04. Aktuális Nyílt nap Kiemelt hírek 2026.december 7-én (hétfő) 9 órától nyílt napot szervezünk az iskolaválasztás előtt álló óvodások szülein…",
+     "text": "…ran ismételt kérdések Kapcsolat Alapítvány Kőbányai Széchenyi István Általános Iskola DÖK (mikulás) 2026.12.04. [dinamikus_hirek] Kiemelt Hírek Nyílt nap Kiemelt hírek 2026.december 7-én (hétfő) 9 órától nyílt napot szervezünk az iskolaválasztás előt…",
      "url": "https://www.szechenyibp10.hu/",
      "found": "2026-12-01"
     },
     {
      "date": "2026-12-07",
      "time": "09:00",
-     "text": "…bányai Széchenyi István Általános Iskola DÖK (mikulás) 2026.12.04. Aktuális Nyílt nap Kiemelt hírek 2026.december 7-én (hétfő) 9 órától nyílt napot szervezünk az iskolaválasztás előtt álló óvodások szüleinek. Részvételi szándékukat december 5-ig jelezheti…",
+     "text": "…Általános Iskola DÖK (mikulás) 2026.12.04. [dinamikus_hirek] Kiemelt Hírek Nyílt nap Kiemelt hírek 2026.december 7-én (hétfő) 9 órától nyílt napot szervezünk az iskolaválasztás előtt álló óvodások szüleinek. Részvételi szándékukat december 5-ig jelezheti…",
      "url": "https://www.szechenyibp10.hu/",
      "found": "2026-12-03"
     },
@@ -512,12 +513,11 @@
   "c44": {
    "st": "aktiv",
    "url": "https://harmat88.hu/",
-   "pages": 7,
+   "pages": 4,
    "hits": [],
    "rel": [
-    "https://harmat88.hu/leendo-elsosoknek/",
     "https://harmat88.hu/nyilt-orak-also-tagozatos-tanuloink-szulei-reszere/",
-    "https://harmat88.hu/hirek/"
+    "https://harmat88.hu/programok/"
    ],
    "okAt": "2026-12-04"
   },
