@@ -1,6 +1,6 @@
 {
  "v": 1,
- "gen": "2026-12-05T08:31:08.876Z",
+ "gen": "2026-12-05T13:27:29.523Z",
  "s": {
   "c01": {
    "st": "aktiv",
@@ -62,7 +62,8 @@
     "https://csoma.edu.hu/leendo-elsosoknek-szervezett-10-12-i-nyilt-nap-programja/",
     "https://csoma.edu.hu/kozponti-felvetelivel-kapcsolatos-informaciok/"
    ],
-   "okAt": "2026-12-05"
+   "okAt": "2026-12-05",
+   "stale": "UND_ERR_CONNECT_TIMEOUT"
   },
   "c05": {
    "st": "aktiv",
@@ -118,17 +119,18 @@
     "https://sugarsuli.edu.hu/beiratkozas/beiskolazasi-korzetunk/",
     "https://sugarsuli.edu.hu/beiratkozas/leendo-elsosoknek/"
    ],
-   "okAt": "2026-12-05"
+   "okAt": "2026-12-05",
+   "stale": "UND_ERR_CONNECT_TIMEOUT"
   },
   "c08": {
    "st": "aktiv",
    "url": "https://ujlak.com/",
-   "pages": 6,
+   "pages": 5,
    "hits": [],
    "rel": [
     "https://ujlak.com/cikk/felhivas-a-tankotelesse-valo-gyermekek-iskolai-beiratasara",
     "https://ujlak.com/oko-programok",
-    "https://ujlak.com/cikk/allashirdetes"
+    "https://ujlak.com/cikk-keres.html?k=%C3%96ko+programok"
    ],
    "okAt": "2026-12-05"
   },
@@ -157,8 +159,7 @@
     "https://jokaim.edu.hu/cikk/nyilt-nap-a-rendorsegen",
     "https://jokaim.edu.hu/programok"
    ],
-   "okAt": "2026-12-04",
-   "stale": "HTTP 429"
+   "okAt": "2026-12-05"
   },
   "c10": {
    "st": "aktiv",
@@ -174,7 +175,8 @@
    "pages": 1,
    "hits": [],
    "rel": [],
-   "okAt": "2026-12-05"
+   "okAt": "2026-12-05",
+   "stale": "UND_ERR_CONNECT_TIMEOUT"
   },
   "c20": {
    "st": "aktiv",
@@ -196,7 +198,8 @@
    "rel": [
     "https://cinkota23.edu.hu/aktualis.htm"
    ],
-   "okAt": "2026-12-05"
+   "okAt": "2026-12-05",
+   "stale": "UND_ERR_CONNECT_TIMEOUT"
   },
   "c22": {
    "st": "aktiv",
@@ -218,7 +221,8 @@
     "https://www.hermanbp.edu.hu/beiratkozasi-informaciok/",
     "https://www.hermanbp.edu.hu/foglalkozasok-leendo-elsosoknek/"
    ],
-   "okAt": "2026-12-05"
+   "okAt": "2026-12-05",
+   "stale": "UND_ERR_CONNECT_TIMEOUT"
   },
   "c24": {
    "st": "aktiv",
@@ -274,7 +278,8 @@
    "pages": 9,
    "hits": [],
    "rel": [],
-   "okAt": "2026-12-05"
+   "okAt": "2026-12-05",
+   "stale": "UND_ERR_CONNECT_TIMEOUT"
   },
   "c29": {
    "st": "aktiv",
@@ -322,7 +327,8 @@
     "https://www.neriiskola.hu/category/okoiskolai-hirek/",
     "https://www.neriiskola.hu/category/hirek/"
    ],
-   "okAt": "2026-12-05"
+   "okAt": "2026-12-05",
+   "stale": "UND_ERR_CONNECT_TIMEOUT"
   },
   "c32": {
    "st": "js",
@@ -473,7 +479,8 @@
     "https://fekete-bp10.edu.hu/esemeny/gasztvital-szuloi-kostolas/",
     "https://fekete-bp10.edu.hu/esemenyek/"
    ],
-   "okAt": "2026-12-05"
+   "okAt": "2026-12-05",
+   "stale": "UND_ERR_CONNECT_TIMEOUT"
   },
   "c43": {
    "st": "aktiv",
@@ -631,7 +638,8 @@
     "https://szervatiusz.edu.hu/index.php/en-us/leendo-elsosoeknek-en-us/aktualis",
     "https://szervatiusz.edu.hu/index.php/en-us/leendo-elsosoeknek-en-us/igenyfelmero-lap"
    ],
-   "okAt": "2026-12-05"
+   "okAt": "2026-12-05",
+   "stale": "UND_ERR_CONNECT_TIMEOUT"
   },
   "c50": {
    "st": "aktiv",
