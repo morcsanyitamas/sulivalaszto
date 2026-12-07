@@ -1,6 +1,6 @@
 {
  "v": 1,
- "gen": "2026-12-07T06:51:58.413Z",
+ "gen": "2026-12-07T15:37:24.046Z",
  "s": {
   "c01": {
    "st": "aktiv",
@@ -123,18 +123,19 @@
   "c08": {
    "st": "aktiv",
    "url": "https://ujlak.com/",
-   "pages": 4,
+   "pages": 5,
    "hits": [],
    "rel": [
     "https://ujlak.com/cikk/felhivas-a-tankotelesse-valo-gyermekek-iskolai-beiratasara",
-    "https://ujlak.com/oko-programok"
+    "https://ujlak.com/oko-programok",
+    "https://ujlak.com/cikk/allashirdetes"
    ],
    "okAt": "2026-12-07"
   },
   "c09": {
    "st": "aktiv",
    "url": "https://jokaim.edu.hu/",
-   "pages": 2,
+   "pages": 5,
    "hits": [
     {
      "date": "2027-01-13",
@@ -152,7 +153,9 @@
     }
    ],
    "rel": [
-    "https://jokaim.edu.hu/beiratkozoknak"
+    "https://jokaim.edu.hu/beiratkozoknak",
+    "https://jokaim.edu.hu/programok",
+    "https://jokaim.edu.hu/hirek"
    ],
    "okAt": "2026-12-07"
   },
@@ -318,7 +321,8 @@
     "https://www.neriiskola.hu/category/okoiskolai-hirek/",
     "https://www.neriiskola.hu/category/hirek/"
    ],
-   "okAt": "2026-12-07"
+   "okAt": "2026-12-07",
+   "stale": "UND_ERR_CONNECT_TIMEOUT"
   },
   "c32": {
    "st": "js",
@@ -849,21 +853,9 @@
   "c68": {
    "st": "aktiv",
    "url": "https://petofivecses.hu/",
-   "pages": 11,
-   "hits": [
-    {
-     "date": "2027-03-05",
-     "time": null,
-     "text": "…ltések Gyermekvédelem Leendő elsősöknek Hírek Leendő elsősöknek Téged is vár a „halacskás iskola” ! március 5, 2026 március 25, 2026 igh Szeretettel várjuk azokat a leendő elsősöket, akiknek szülei szeretnék gyermeküket egy klasszikus értékrendet ké…",
-     "url": "https://petofivecses.hu/category/leendo-elsosoknek/",
-     "found": "2026-10-06"
-    }
-   ],
-   "rel": [
-    "https://petofivecses.hu/category/leendo-elsosoknek/",
-    "https://petofivecses.hu/beiratkozas-leendo-elsosoknek/",
-    "https://petofivecses.hu/kozepiskolai-felveteli/"
-   ],
+   "pages": 1,
+   "hits": [],
+   "rel": [],
    "okAt": "2026-12-07"
   },
   "c69": {
