@@ -1,6 +1,6 @@
 {
  "v": 1,
- "gen": "2026-12-10T08:19:00.854Z",
+ "gen": "2026-12-10T19:49:47.562Z",
  "s": {
   "c01": {
    "st": "aktiv",
@@ -101,19 +101,19 @@
   "c08": {
    "st": "aktiv",
    "url": "https://ujlak.com/",
-   "pages": 6,
+   "pages": 5,
    "hits": [],
    "rel": [
     "https://ujlak.com/cikk/felhivas-a-tankotelesse-valo-gyermekek-iskolai-beiratasara",
     "https://ujlak.com/oko-programok",
-    "https://ujlak.com/cikk/allashirdetes"
+    "https://ujlak.com/cikk-keres.html?k=%C3%96ko+programok"
    ],
    "okAt": "2026-12-10"
   },
   "c09": {
    "st": "aktiv",
    "url": "https://jokaim.edu.hu/",
-   "pages": 7,
+   "pages": 4,
    "hits": [
     {
      "date": "2027-01-13",
@@ -133,10 +133,9 @@
    "rel": [
     "https://jokaim.edu.hu/beiratkozoknak",
     "https://jokaim.edu.hu/cikk/nyilt-nap-a-rendorsegen",
-    "https://jokaim.edu.hu/programok"
+    "https://jokaim.edu.hu/cikk-keres.html?k=H%C3%ADrek"
    ],
-   "okAt": "2026-12-09",
-   "stale": "HTTP 429"
+   "okAt": "2026-12-10"
   },
   "c10": {
    "st": "aktiv",
@@ -214,7 +213,7 @@
    "rel": [
     "https://jokai16.hu/leendo-elsosoknek/",
     "https://jokai16.hu/naptar/",
-    "https://jokai16.hu/naptar/action~oneday/exact_date~10-12-2026/"
+    "https://jokai16.hu/naptar/action~oneday/exact_date~14-12-2026/"
    ],
    "okAt": "2026-12-10"
   },
@@ -234,7 +233,8 @@
    "rel": [
     "https://kolcseybp16.hu/esemenynaptar"
    ],
-   "okAt": "2026-12-10"
+   "okAt": "2026-12-10",
+   "stale": "a domain nem létezik"
   },
   "c26": {
    "st": "aktiv",
@@ -625,11 +625,11 @@
    "pages": 6,
    "hits": [
     {
-     "date": "2026-12-09",
+     "date": "2027-01-13",
      "time": null,
-     "text": "…i is megtalálhatóak és igény esetén a naptárába szinkronizálhatóak. Regisztráció: Csukás Csipegető: 2026. december 09. LEENDŐ ELSŐS TANÍTÓ NÉNIK A 2027/2028. TANÉVBEN: Határtalanul! „Csodálatos Szepesség és a Magas-Tátra” tanulmányi kirándulás Beszámoló a H…",
+     "text": "…i is megtalálhatóak és igény esetén a naptárába szinkronizálhatóak. Regisztráció: Csukás Csipegető: 2027. január 13. LEENDŐ ELSŐS TANÍTÓ NÉNIK A 2027/2028. TANÉVBEN: Határtalanul! „Csodálatos Szepesség és a Magas-Tátra” tanulmányi kirándulás Beszámoló a H…",
      "url": "https://ulloiiskola.hu/",
-     "found": "2026-11-20"
+     "found": "2026-12-10"
     }
    ],
    "rel": [
@@ -652,7 +652,8 @@
    "pages": 2,
    "hits": [],
    "rel": [],
-   "okAt": "2026-12-10"
+   "okAt": "2026-12-10",
+   "stale": "a domain nem létezik"
   },
   "c53": {
    "st": "aktiv",
@@ -804,7 +805,8 @@
    "pages": 5,
    "hits": [],
    "rel": [],
-   "okAt": "2026-12-10"
+   "okAt": "2026-12-10",
+   "stale": "a domain nem létezik"
   },
   "c66": {
    "st": "aktiv",
