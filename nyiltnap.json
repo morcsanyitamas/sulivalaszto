@@ -1,6 +1,6 @@
 {
  "v": 1,
- "gen": "2026-12-12T13:06:58.817Z",
+ "gen": "2026-12-12T19:46:26.968Z",
  "s": {
   "c01": {
    "st": "aktiv",
@@ -101,19 +101,19 @@
   "c08": {
    "st": "aktiv",
    "url": "https://ujlak.com/",
-   "pages": 6,
+   "pages": 5,
    "hits": [],
    "rel": [
     "https://ujlak.com/cikk/felhivas-a-tankotelesse-valo-gyermekek-iskolai-beiratasara",
     "https://ujlak.com/oko-programok",
-    "https://ujlak.com/cikk/allashirdetes"
+    "https://ujlak.com/cikk-keres.html?k=%C3%96ko+programok"
    ],
    "okAt": "2026-12-12"
   },
   "c09": {
    "st": "aktiv",
    "url": "https://jokaim.edu.hu/",
-   "pages": 6,
+   "pages": 5,
    "hits": [
     {
      "date": "2027-01-13",
@@ -132,11 +132,10 @@
    ],
    "rel": [
     "https://jokaim.edu.hu/beiratkozoknak",
-    "https://jokaim.edu.hu/programok",
-    "https://jokaim.edu.hu/cikk-keres.html?k=H%C3%ADrek"
+    "https://jokaim.edu.hu/cikk/nyilt-nap-a-rendorsegen",
+    "https://jokaim.edu.hu/programok"
    ],
-   "okAt": "2026-12-11",
-   "stale": "HTTP 429"
+   "okAt": "2026-12-12"
   },
   "c10": {
    "st": "aktiv",
@@ -165,6 +164,13 @@
      "text": "…t Online beiratkozás Személyes beiratkozás « Összes Események Nyílt nap leendő elsős szülők részére 2027.03.03. @ 08:00 - 12:00 « Aranyos Percek ovisoknak: farsang Aranyos Percek ovisoknak: tavaszi zsongás » + Google Naptár + iCal Exportálás Részlete…",
      "url": "https://bekecs78.hu/index.php/event/nyilt-nap-leendo-elsos-szulok-reszere/",
      "found": "2026-12-08"
+    },
+    {
+     "date": "2027-04-13",
+     "time": null,
+     "text": "…17:15 Aranyos Percek ovisoknak: farsang márc 3 08:00 - 12:00 Nyílt nap leendő elsős szülők részére ápr 13 16:15 - 17:15 Aranyos Percek ovisoknak: tavaszi zsongás View More Budapest XVI. Kerületi Arany János Általános Iskola © 2026. Minden jog fe…",
+     "url": "https://bekecs78.hu/",
+     "found": "2026-12-12"
     }
    ],
    "rel": [
@@ -172,8 +178,7 @@
     "https://bekecs78.hu/index.php/tovabbtanulas/felveteli-tajekoztato-8-evfolyam/",
     "https://bekecs78.hu/index.php/2026/11/11/aranykaland-iskolaismerkedo-foglalkozasok/"
    ],
-   "okAt": "2026-12-11",
-   "stale": "időtúllépés"
+   "okAt": "2026-12-12"
   },
   "c21": {
    "st": "aktiv",
@@ -489,8 +494,7 @@
     "https://harmat88.hu/nyilt-orak-also-tagozatos-tanuloink-szulei-reszere/",
     "https://harmat88.hu/hirek/"
    ],
-   "okAt": "2026-12-11",
-   "stale": "időtúllépés"
+   "okAt": "2026-12-12"
   },
   "c45": {
    "st": "aktiv",
