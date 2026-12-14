@@ -1,6 +1,6 @@
 {
  "v": 1,
- "gen": "2026-12-14T11:10:30.363Z",
+ "gen": "2026-12-14T21:04:23.682Z",
  "s": {
   "c01": {
    "st": "aktiv",
@@ -101,7 +101,7 @@
   "c08": {
    "st": "aktiv",
    "url": "https://ujlak.com/",
-   "pages": 6,
+   "pages": 5,
    "hits": [],
    "rel": [
     "https://ujlak.com/cikk/felhivas-a-tankotelesse-valo-gyermekek-iskolai-beiratasara",
@@ -113,7 +113,7 @@
   "c09": {
    "st": "aktiv",
    "url": "https://jokaim.edu.hu/",
-   "pages": 5,
+   "pages": 4,
    "hits": [
     {
      "date": "2027-01-13",
@@ -132,11 +132,9 @@
    ],
    "rel": [
     "https://jokaim.edu.hu/beiratkozoknak",
-    "https://jokaim.edu.hu/programok",
-    "https://jokaim.edu.hu/hirek"
+    "https://jokaim.edu.hu/programok"
    ],
-   "okAt": "2026-12-13",
-   "stale": "HTTP 429"
+   "okAt": "2026-12-14"
   },
   "c10": {
    "st": "aktiv",
@@ -179,7 +177,8 @@
     "https://bekecs78.hu/index.php/tovabbtanulas/felveteli-tajekoztato-8-evfolyam/",
     "https://bekecs78.hu/index.php/2026/11/11/aranykaland-iskolaismerkedo-foglalkozasok/"
    ],
-   "okAt": "2026-12-14"
+   "okAt": "2026-12-14",
+   "stale": "HTTP 500"
   },
   "c21": {
    "st": "aktiv",
@@ -447,7 +446,7 @@
    "rel": [
     "https://fekete-bp10.edu.hu/leendo-elsosoknek/",
     "https://fekete-bp10.edu.hu/esemeny/alsos-nyiltnap/",
-    "https://fekete-bp10.edu.hu/esemeny/gasztvital-szuloi-kostolas/"
+    "https://fekete-bp10.edu.hu/esemeny/felsos-nyiltnap/"
    ],
    "okAt": "2026-12-14"
   },
