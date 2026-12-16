@@ -1,6 +1,6 @@
 {
  "v": 1,
- "gen": "2026-12-16T06:58:57.288Z",
+ "gen": "2026-12-16T15:27:36.939Z",
  "s": {
   "c01": {
    "st": "aktiv",
@@ -62,8 +62,7 @@
     "https://csoma.edu.hu/leendo-elsosoknek-szervezett-10-12-i-nyilt-nap-programja/",
     "https://csoma.edu.hu/kozponti-felvetelivel-kapcsolatos-informaciok/"
    ],
-   "okAt": "2026-12-14",
-   "stale": "UND_ERR_CONNECT_TIMEOUT"
+   "okAt": "2026-12-16"
   },
   "c05": {
    "st": "aktiv",
@@ -102,11 +101,9 @@
   "c06": {
    "st": "aktiv",
    "url": "https://diadal.hu/",
-   "pages": 5,
+   "pages": 1,
    "hits": [],
-   "rel": [
-    "https://diadal.hu/elsosoknek/"
-   ],
+   "rel": [],
    "okAt": "2026-12-16"
   },
   "c07": {
@@ -119,23 +116,24 @@
     "https://sugarsuli.edu.hu/beiratkozas/beiskolazasi-korzetunk/",
     "https://sugarsuli.edu.hu/beiratkozas/leendo-elsosoknek/"
    ],
-   "okAt": "2026-12-14",
-   "stale": "UND_ERR_CONNECT_TIMEOUT"
+   "okAt": "2026-12-16"
   },
   "c08": {
    "st": "aktiv",
    "url": "https://ujlak.com/",
-   "pages": 2,
+   "pages": 6,
    "hits": [],
    "rel": [
-    "https://ujlak.com/cikk/felhivas-a-tankotelesse-valo-gyermekek-iskolai-beiratasara"
+    "https://ujlak.com/cikk/felhivas-a-tankotelesse-valo-gyermekek-iskolai-beiratasara",
+    "https://ujlak.com/oko-programok",
+    "https://ujlak.com/cikk/allashirdetes"
    ],
    "okAt": "2026-12-16"
   },
   "c09": {
    "st": "aktiv",
    "url": "https://jokaim.edu.hu/",
-   "pages": 4,
+   "pages": 7,
    "hits": [
     {
      "date": "2027-01-13",
@@ -154,16 +152,43 @@
    ],
    "rel": [
     "https://jokaim.edu.hu/beiratkozoknak",
-    "https://jokaim.edu.hu/cikk/nyilt-nap-a-rendorsegen"
+    "https://jokaim.edu.hu/cikk/nyilt-nap-a-rendorsegen",
+    "https://jokaim.edu.hu/hirek"
    ],
    "okAt": "2026-12-16"
   },
   "c10": {
    "st": "aktiv",
    "url": "https://www.palapostol.hu/",
-   "pages": 1,
-   "hits": [],
-   "rel": [],
+   "pages": 11,
+   "hits": [
+    {
+     "date": "2027-01-11",
+     "time": "17:00",
+     "text": "…aink Pedagógusaink Beiratkozás További oldalak Bemutatkozás Osztályaink Pedagógusaink Beiratkozás 1 2027. január 11., 17 óra Tájékoztató a leendő elsősök szüleinek 2 2027. február 2., 9., 16. és 23., 16:30 Iskolahívogató foglalkozások a leendő elsősöknek,…",
+     "url": "https://www.palapostol.hu/altalanos-iskola/beiratkozas/",
+     "found": "2026-12-16"
+    },
+    {
+     "date": "2027-02-02",
+     "time": "16:30",
+     "text": "…yaink Pedagógusaink Beiratkozás 1 2027. január 11., 17 óra Tájékoztató a leendő elsősök szüleinek 2 2027. február 2., 9., 16. és 23., 16:30 Iskolahívogató foglalkozások a leendő elsősöknek, keddenként 3 2027. április 22–23. Beiratkozás az első évfolyamra…",
+     "url": "https://www.palapostol.hu/altalanos-iskola/beiratkozas/",
+     "found": "2026-12-16"
+    },
+    {
+     "date": "2027-04-22",
+     "time": null,
+     "text": "…7. február 2., 9., 16. és 23., 16:30 Iskolahívogató foglalkozások a leendő elsősöknek, keddenként 3 2027. április 22–23. Beiratkozás az első évfolyamra Dokumentumok PDF Jelentkezési lap első osztályba, 2026/27 Jelentkezés és felvételi A 2026/27-es tanévre…",
+     "url": "https://www.palapostol.hu/altalanos-iskola/beiratkozas/",
+     "found": "2026-12-16"
+    }
+   ],
+   "rel": [
+    "https://www.palapostol.hu/altalanos-iskola/beiratkozas/",
+    "https://www.palapostol.hu/hirek/iskolahivogato-foglalkozasok-2027/",
+    "https://www.palapostol.hu/hirek/"
+   ],
    "okAt": "2026-12-16"
   },
   "c11": {
@@ -172,8 +197,7 @@
    "pages": 1,
    "hits": [],
    "rel": [],
-   "okAt": "2026-12-14",
-   "stale": "UND_ERR_CONNECT_TIMEOUT"
+   "okAt": "2026-12-16"
   },
   "c20": {
    "st": "aktiv",
@@ -200,7 +224,8 @@
     "https://bekecs78.hu/index.php/tovabbtanulas/felveteli-tajekoztato-8-evfolyam/",
     "https://bekecs78.hu/index.php/2026/11/11/aranykaland-iskolaismerkedo-foglalkozasok/"
    ],
-   "okAt": "2026-12-16"
+   "okAt": "2026-12-16",
+   "stale": "ETIMEDOUT"
   },
   "c21": {
    "st": "aktiv",
@@ -210,8 +235,7 @@
    "rel": [
     "https://cinkota23.edu.hu/aktualis.htm"
    ],
-   "okAt": "2026-12-14",
-   "stale": "UND_ERR_CONNECT_TIMEOUT"
+   "okAt": "2026-12-16"
   },
   "c22": {
    "st": "aktiv",
@@ -233,8 +257,7 @@
     "https://www.hermanbp.edu.hu/beiratkozasi-informaciok/",
     "https://www.hermanbp.edu.hu/foglalkozasok-leendo-elsosoknek/"
    ],
-   "okAt": "2026-12-14",
-   "stale": "UND_ERR_CONNECT_TIMEOUT"
+   "okAt": "2026-12-16"
   },
   "c24": {
    "st": "aktiv",
@@ -269,7 +292,7 @@
   "c27": {
    "st": "aktiv",
    "url": "https://mora16.hu/",
-   "pages": 8,
+   "pages": 9,
    "hits": [],
    "rel": [],
    "okAt": "2026-12-16"
@@ -280,8 +303,7 @@
    "pages": 9,
    "hits": [],
    "rel": [],
-   "okAt": "2026-12-14",
-   "stale": "UND_ERR_CONNECT_TIMEOUT"
+   "okAt": "2026-12-16"
   },
   "c29": {
    "st": "aktiv",
@@ -329,7 +351,8 @@
     "https://www.neriiskola.hu/category/okoiskolai-hirek/",
     "https://www.neriiskola.hu/category/hirek/"
    ],
-   "okAt": "2026-12-16"
+   "okAt": "2026-12-16",
+   "stale": "UND_ERR_CONNECT_TIMEOUT"
   },
   "c32": {
    "st": "js",
@@ -357,7 +380,8 @@
     "https://www.mullergyorgyiskola.hu/index.php/gyermekfelvetel/iskola",
     "https://www.mullergyorgyiskola.hu/index.php/ovoda/ovodai-gyermekfelvetel"
    ],
-   "okAt": "2026-12-16"
+   "okAt": "2026-12-16",
+   "stale": "ETIMEDOUT"
   },
   "c34": {
    "st": "aktiv",
@@ -437,7 +461,7 @@
   "c42": {
    "st": "aktiv",
    "url": "https://fekete-bp10.edu.hu/",
-   "pages": 8,
+   "pages": 7,
    "hits": [
     {
      "date": "2027-01-20",
@@ -473,8 +497,7 @@
     "https://fekete-bp10.edu.hu/esemeny/alsos-nyiltnap/",
     "https://fekete-bp10.edu.hu/esemeny/felsos-nyiltnap/"
    ],
-   "okAt": "2026-12-14",
-   "stale": "UND_ERR_CONNECT_TIMEOUT"
+   "okAt": "2026-12-16"
   },
   "c43": {
    "st": "aktiv",
@@ -520,7 +543,8 @@
     "https://harmat88.hu/nyilt-orak-also-tagozatos-tanuloink-szulei-reszere/",
     "https://harmat88.hu/hirek/"
    ],
-   "okAt": "2026-12-16"
+   "okAt": "2026-12-16",
+   "stale": "ETIMEDOUT"
   },
   "c45": {
    "st": "aktiv",
@@ -610,8 +634,7 @@
     "https://szervatiusz.edu.hu/index.php/en-us/leendo-elsosoeknek-en-us/aktualis",
     "https://szervatiusz.edu.hu/index.php/en-us/leendo-elsosoeknek-en-us/igenyfelmero-lap"
    ],
-   "okAt": "2026-12-14",
-   "stale": "UND_ERR_CONNECT_TIMEOUT"
+   "okAt": "2026-12-16"
   },
   "c50": {
    "st": "aktiv",
@@ -724,8 +747,7 @@
    "rel": [
     "http://kreativiskola.eu/hu_hu/jelentkezes-es-beiratkozas/"
    ],
-   "okAt": "2026-12-16",
-   "stale": "időtúllépés"
+   "okAt": "2026-12-16"
   },
   "c60": {
    "st": "aktiv",
