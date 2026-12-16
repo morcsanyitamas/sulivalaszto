@@ -1,6 +1,6 @@
 {
  "v": 1,
- "gen": "2026-12-16T00:28:55.016Z",
+ "gen": "2026-12-16T06:58:57.288Z",
  "s": {
   "c01": {
    "st": "aktiv",
@@ -125,12 +125,10 @@
   "c08": {
    "st": "aktiv",
    "url": "https://ujlak.com/",
-   "pages": 6,
+   "pages": 2,
    "hits": [],
    "rel": [
-    "https://ujlak.com/cikk/felhivas-a-tankotelesse-valo-gyermekek-iskolai-beiratasara",
-    "https://ujlak.com/oko-programok",
-    "https://ujlak.com/cikk/allashirdetes"
+    "https://ujlak.com/cikk/felhivas-a-tankotelesse-valo-gyermekek-iskolai-beiratasara"
    ],
    "okAt": "2026-12-16"
   },
@@ -156,7 +154,7 @@
    ],
    "rel": [
     "https://jokaim.edu.hu/beiratkozoknak",
-    "https://jokaim.edu.hu/hirek"
+    "https://jokaim.edu.hu/cikk/nyilt-nap-a-rendorsegen"
    ],
    "okAt": "2026-12-16"
   },
@@ -561,8 +559,7 @@
     "https://janikovszky.net/beiratkozas/",
     "https://janikovszky.net/leendo-elsos-tanito-nenik/"
    ],
-   "okAt": "2026-12-14",
-   "stale": "a tartalmat JavaScript tölti be, szövegként nem olvasható"
+   "okAt": "2026-12-16"
   },
   "c47": {
    "st": "aktiv",
@@ -717,8 +714,7 @@
     "https://christophoruswaldorf.hu/iskola/altalanos-iskola-nyilt-alkalmak/",
     "https://christophoruswaldorf.hu/iskola/jelentkezes/elsos-jelentkezes/"
    ],
-   "okAt": "2026-12-14",
-   "stale": "UND_ERR_CONNECT_TIMEOUT"
+   "okAt": "2026-12-16"
   },
   "c55": {
    "st": "aktiv",
@@ -728,7 +724,8 @@
    "rel": [
     "http://kreativiskola.eu/hu_hu/jelentkezes-es-beiratkozas/"
    ],
-   "okAt": "2026-12-16"
+   "okAt": "2026-12-16",
+   "stale": "időtúllépés"
   },
   "c60": {
    "st": "aktiv",
