@@ -1,6 +1,6 @@
 {
  "v": 1,
- "gen": "2026-12-17T07:26:33.069Z",
+ "gen": "2026-12-17T11:01:28.821Z",
  "s": {
   "c01": {
    "st": "aktiv",
@@ -153,10 +153,9 @@
    "rel": [
     "https://jokaim.edu.hu/beiratkozoknak",
     "https://jokaim.edu.hu/cikk/nyilt-nap-a-rendorsegen",
-    "https://jokaim.edu.hu/hirek"
+    "https://jokaim.edu.hu/programok"
    ],
-   "okAt": "2026-12-16",
-   "stale": "HTTP 429"
+   "okAt": "2026-12-17"
   },
   "c10": {
    "st": "aktiv",
@@ -291,7 +290,8 @@
     "https://jokai16.hu/naptar/",
     "https://jokai16.hu/naptar/action~oneday/exact_date~18-12-2026/"
    ],
-   "okAt": "2026-12-17"
+   "okAt": "2026-12-17",
+   "stale": "HTTP 403"
   },
   "c25": {
    "st": "aktiv",
@@ -409,7 +409,8 @@
    "pages": 2,
    "hits": [],
    "rel": [],
-   "okAt": "2026-12-17"
+   "okAt": "2026-12-17",
+   "stale": "UND_ERR_CONNECT_TIMEOUT"
   },
   "c35": {
    "st": "aktiv",
@@ -575,7 +576,8 @@
     "https://www.kadasuli.hu/iskolankrol/esemenynaptar",
     "https://www.kadasuli.hu/index.php/iskolankrol/esemenynaptar"
    ],
-   "okAt": "2026-12-17"
+   "okAt": "2026-12-17",
+   "stale": "HTTP 403"
   },
   "c46": {
    "st": "aktiv",
