@@ -1,6 +1,6 @@
 {
  "v": 1,
- "gen": "2026-12-20T10:13:05.739Z",
+ "gen": "2026-12-20T11:13:48.286Z",
  "s": {
   "c01": {
    "st": "aktiv",
@@ -123,19 +123,18 @@
   "c08": {
    "st": "aktiv",
    "url": "https://ujlak.com/",
-   "pages": 6,
+   "pages": 4,
    "hits": [],
    "rel": [
     "https://ujlak.com/cikk/felhivas-a-tankotelesse-valo-gyermekek-iskolai-beiratasara",
-    "https://ujlak.com/oko-programok",
-    "https://ujlak.com/cikk/allashirdetes"
+    "https://ujlak.com/oko-programok"
    ],
    "okAt": "2026-12-20"
   },
   "c09": {
    "st": "aktiv",
    "url": "https://jokaim.edu.hu/",
-   "pages": 5,
+   "pages": 2,
    "hits": [
     {
      "date": "2027-01-13",
@@ -153,9 +152,7 @@
     }
    ],
    "rel": [
-    "https://jokaim.edu.hu/beiratkozoknak",
-    "https://jokaim.edu.hu/programok",
-    "https://jokaim.edu.hu/hirek"
+    "https://jokaim.edu.hu/beiratkozoknak"
    ],
    "okAt": "2026-12-20"
   },
