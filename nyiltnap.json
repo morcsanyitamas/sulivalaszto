@@ -1,6 +1,6 @@
 {
  "v": 1,
- "gen": "2026-12-22T11:09:40.846Z",
+ "gen": "2026-12-22T11:44:30.542Z",
  "s": {
   "c01": {
    "st": "aktiv",
@@ -8,7 +8,8 @@
    "pages": 3,
    "hits": [],
    "rel": [],
-   "okAt": "2026-12-22"
+   "okAt": "2026-12-22",
+   "stale": "UND_ERR_CONNECT_TIMEOUT"
   },
   "c02": {
    "st": "js",
@@ -28,7 +29,8 @@
     "https://www.kossuthiskolarakoskert.hu/wp/?cat=36",
     "https://www.kossuthiskolarakoskert.hu/wp/?tag=leendo-elsosoknek"
    ],
-   "okAt": "2026-12-22"
+   "okAt": "2026-12-22",
+   "stale": "UND_ERR_CONNECT_TIMEOUT"
   },
   "c04": {
    "st": "aktiv",
@@ -62,7 +64,8 @@
     "https://csoma.edu.hu/leendo-elsosoknek-szervezett-10-12-i-nyilt-nap-programja/",
     "https://csoma.edu.hu/kozponti-felvetelivel-kapcsolatos-informaciok/"
    ],
-   "okAt": "2026-12-22"
+   "okAt": "2026-12-22",
+   "stale": "UND_ERR_CONNECT_TIMEOUT"
   },
   "c05": {
    "st": "aktiv",
@@ -118,7 +121,8 @@
     "https://sugarsuli.edu.hu/beiratkozas/beiskolazasi-korzetunk/",
     "https://sugarsuli.edu.hu/beiratkozas/leendo-elsosoknek/"
    ],
-   "okAt": "2026-12-22"
+   "okAt": "2026-12-22",
+   "stale": "UND_ERR_CONNECT_TIMEOUT"
   },
   "c08": {
    "st": "aktiv",
@@ -135,7 +139,7 @@
   "c09": {
    "st": "aktiv",
    "url": "https://jokaim.edu.hu/",
-   "pages": 4,
+   "pages": 6,
    "hits": [
     {
      "date": "2027-01-13",
@@ -154,10 +158,10 @@
    ],
    "rel": [
     "https://jokaim.edu.hu/beiratkozoknak",
-    "https://jokaim.edu.hu/hirek"
+    "https://jokaim.edu.hu/cikk/nyilt-nap-a-rendorsegen",
+    "https://jokaim.edu.hu/programok"
    ],
-   "okAt": "2026-12-21",
-   "stale": "HTTP 429"
+   "okAt": "2026-12-22"
   },
   "c10": {
    "st": "aktiv",
@@ -205,7 +209,8 @@
     "https://www.palapostol.hu/hirek/iskolahivogato-foglalkozasok-2027/",
     "https://www.palapostol.hu/hirek/"
    ],
-   "okAt": "2026-12-22"
+   "okAt": "2026-12-22",
+   "stale": "a tartalmat JavaScript tölti be, szövegként nem olvasható"
   },
   "c11": {
    "st": "aktiv",
@@ -213,7 +218,8 @@
    "pages": 1,
    "hits": [],
    "rel": [],
-   "okAt": "2026-12-22"
+   "okAt": "2026-12-22",
+   "stale": "UND_ERR_CONNECT_TIMEOUT"
   },
   "c20": {
    "st": "aktiv",
@@ -250,7 +256,8 @@
    "rel": [
     "https://cinkota23.edu.hu/aktualis.htm"
    ],
-   "okAt": "2026-12-22"
+   "okAt": "2026-12-22",
+   "stale": "UND_ERR_CONNECT_TIMEOUT"
   },
   "c22": {
    "st": "aktiv",
@@ -280,7 +287,8 @@
     "https://www.hermanbp.edu.hu/beiratkozasi-informaciok/",
     "https://www.hermanbp.edu.hu/foglalkozasok-leendo-elsosoknek/"
    ],
-   "okAt": "2026-12-22"
+   "okAt": "2026-12-22",
+   "stale": "UND_ERR_CONNECT_TIMEOUT"
   },
   "c24": {
    "st": "aktiv",
@@ -300,7 +308,8 @@
    "pages": 11,
    "hits": [],
    "rel": [],
-   "okAt": "2026-12-22"
+   "okAt": "2026-12-22",
+   "stale": "a tartalmat JavaScript tölti be, szövegként nem olvasható"
   },
   "c26": {
    "st": "aktiv",
@@ -318,7 +327,8 @@
    "pages": 9,
    "hits": [],
    "rel": [],
-   "okAt": "2026-12-22"
+   "okAt": "2026-12-22",
+   "stale": "a tartalmat JavaScript tölti be, szövegként nem olvasható"
   },
   "c28": {
    "st": "aktiv",
@@ -326,7 +336,8 @@
    "pages": 9,
    "hits": [],
    "rel": [],
-   "okAt": "2026-12-22"
+   "okAt": "2026-12-22",
+   "stale": "UND_ERR_CONNECT_TIMEOUT"
   },
   "c29": {
    "st": "aktiv",
@@ -377,7 +388,8 @@
     "https://tancsics16.hu/blog/",
     "https://tancsics16.hu/esemenyek/"
    ],
-   "okAt": "2026-12-22"
+   "okAt": "2026-12-22",
+   "stale": "a tartalmat JavaScript tölti be, szövegként nem olvasható"
   },
   "c31": {
    "st": "aktiv",
@@ -425,7 +437,8 @@
    "pages": 2,
    "hits": [],
    "rel": [],
-   "okAt": "2026-12-22"
+   "okAt": "2026-12-22",
+   "stale": "UND_ERR_CONNECT_TIMEOUT"
   },
   "c35": {
    "st": "aktiv",
@@ -450,7 +463,8 @@
    "rel": [
     "https://www.waldorfsuli.hu/kozosseg/esemenyek/?id=404"
    ],
-   "okAt": "2026-12-22"
+   "okAt": "2026-12-22",
+   "stale": "a tartalmat JavaScript tölti be, szövegként nem olvasható"
   },
   "c40": {
    "st": "aktiv",
@@ -533,7 +547,8 @@
     "https://fekete-bp10.edu.hu/esemeny/alsos-nyiltnap/",
     "https://fekete-bp10.edu.hu/esemeny/felsos-nyiltnap/"
    ],
-   "okAt": "2026-12-22"
+   "okAt": "2026-12-22",
+   "stale": "UND_ERR_CONNECT_TIMEOUT"
   },
   "c43": {
    "st": "aktiv",
@@ -560,7 +575,8 @@
     "https://www.szechenyibp10.hu/2026/12/nyilt-nap/",
     "https://www.szechenyibp10.hu/2026/11/iskolakostolgato/"
    ],
-   "okAt": "2026-12-22"
+   "okAt": "2026-12-22",
+   "stale": "UND_ERR_CONNECT_TIMEOUT"
   },
   "c44": {
    "st": "aktiv",
@@ -612,7 +628,8 @@
     "https://janikovszky.net/beiratkozas/",
     "https://janikovszky.net/leendo-elsos-tanito-nenik/"
    ],
-   "okAt": "2026-12-22"
+   "okAt": "2026-12-22",
+   "stale": "a tartalmat JavaScript tölti be, szövegként nem olvasható"
   },
   "c47": {
    "st": "aktiv",
@@ -636,7 +653,8 @@
     "https://www.bem-iskola.hu/index.php/sulicsengo-mobil",
     "https://www.bem-iskola.hu/index.php"
    ],
-   "okAt": "2026-12-22"
+   "okAt": "2026-12-22",
+   "stale": "UND_ERR_CONNECT_TIMEOUT"
   },
   "c49": {
    "st": "aktiv",
@@ -663,7 +681,8 @@
     "https://szervatiusz.edu.hu/index.php/en-us/leendo-elsosoeknek-en-us/aktualis",
     "https://szervatiusz.edu.hu/index.php/en-us/leendo-elsosoeknek-en-us/igenyfelmero-lap"
    ],
-   "okAt": "2026-12-22"
+   "okAt": "2026-12-22",
+   "stale": "UND_ERR_CONNECT_TIMEOUT"
   },
   "c50": {
    "st": "aktiv",
@@ -689,7 +708,8 @@
     "https://ulloiiskola.hu/beiskolazas/?",
     "https://ulloiiskola.hu/?"
    ],
-   "okAt": "2026-12-22"
+   "okAt": "2026-12-22",
+   "stale": "UND_ERR_CONNECT_TIMEOUT"
   },
   "c51": {
    "st": "nincs",
@@ -705,7 +725,8 @@
    "pages": 2,
    "hits": [],
    "rel": [],
-   "okAt": "2026-12-22"
+   "okAt": "2026-12-22",
+   "stale": "a tartalmat JavaScript tölti be, szövegként nem olvasható"
   },
   "c53": {
    "st": "aktiv",
@@ -773,7 +794,8 @@
     "https://christophoruswaldorf.hu/iskola/altalanos-iskola-nyilt-alkalmak/",
     "https://christophoruswaldorf.hu/iskola/jelentkezes/elsos-jelentkezes/"
    ],
-   "okAt": "2026-12-22"
+   "okAt": "2026-12-22",
+   "stale": "UND_ERR_CONNECT_TIMEOUT"
   },
   "c55": {
    "st": "aktiv",
@@ -783,7 +805,8 @@
    "rel": [
     "http://kreativiskola.eu/hu_hu/jelentkezes-es-beiratkozas/"
    ],
-   "okAt": "2026-12-22"
+   "okAt": "2026-12-22",
+   "stale": "UND_ERR_CONNECT_TIMEOUT"
   },
   "c60": {
    "st": "aktiv",
@@ -832,7 +855,8 @@
    "rel": [
     "https://laky.ecser.hu/kategoria/lakyhirek/"
    ],
-   "okAt": "2026-12-22"
+   "okAt": "2026-12-22",
+   "stale": "a tartalmat JavaScript tölti be, szövegként nem olvasható"
   },
   "c64": {
    "st": "aktiv",
@@ -840,7 +864,8 @@
    "pages": 6,
    "hits": [],
    "rel": [],
-   "okAt": "2026-12-22"
+   "okAt": "2026-12-22",
+   "stale": "a tartalmat JavaScript tölti be, szövegként nem olvasható"
   },
   "c65": {
    "st": "aktiv",
@@ -848,7 +873,8 @@
    "pages": 5,
    "hits": [],
    "rel": [],
-   "okAt": "2026-12-22"
+   "okAt": "2026-12-22",
+   "stale": "a tartalmat JavaScript tölti be, szövegként nem olvasható"
   },
   "c66": {
    "st": "aktiv",
@@ -856,7 +882,8 @@
    "pages": 7,
    "hits": [],
    "rel": [],
-   "okAt": "2026-12-22"
+   "okAt": "2026-12-22",
+   "stale": "a tartalmat JavaScript tölti be, szövegként nem olvasható"
   },
   "c67": {
    "st": "aktiv",
@@ -864,7 +891,8 @@
    "pages": 11,
    "hits": [],
    "rel": [],
-   "okAt": "2026-12-22"
+   "okAt": "2026-12-22",
+   "stale": "UND_ERR_CONNECT_TIMEOUT"
   },
   "c68": {
    "st": "aktiv",
@@ -884,7 +912,8 @@
     "https://petofivecses.hu/beiratkozas-leendo-elsosoknek/",
     "https://petofivecses.hu/kozepiskolai-felveteli/"
    ],
-   "okAt": "2026-12-22"
+   "okAt": "2026-12-22",
+   "stale": "UND_ERR_CONNECT_TIMEOUT"
   },
   "c69": {
    "st": "aktiv",
@@ -906,7 +935,8 @@
    "rel": [
     "https://kandosuli.hu/blog/2026/05/06/leendo-elsos-diakjaink/"
    ],
-   "okAt": "2026-12-22"
+   "okAt": "2026-12-22",
+   "stale": "UND_ERR_CONNECT_TIMEOUT"
   },
   "c71": {
    "st": "aktiv",
@@ -914,7 +944,8 @@
    "pages": 5,
    "hits": [],
    "rel": [],
-   "okAt": "2026-12-22"
+   "okAt": "2026-12-22",
+   "stale": "UND_ERR_CONNECT_TIMEOUT"
   },
   "c72": {
    "st": "aktiv",
