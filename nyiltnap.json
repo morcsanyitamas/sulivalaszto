@@ -1,6 +1,6 @@
 {
  "v": 1,
- "gen": "2026-12-26T11:03:05.850Z",
+ "gen": "2026-12-26T11:06:57.230Z",
  "s": {
   "c01": {
    "st": "aktiv",
@@ -123,7 +123,7 @@
   "c08": {
    "st": "aktiv",
    "url": "https://ujlak.com/",
-   "pages": 6,
+   "pages": 5,
    "hits": [],
    "rel": [
     "https://ujlak.com/cikk/felhivas-a-tankotelesse-valo-gyermekek-iskolai-beiratasara",
@@ -135,12 +135,9 @@
   "c09": {
    "st": "aktiv",
    "url": "https://jokaim.edu.hu/",
-   "pages": 4,
+   "pages": 1,
    "hits": [],
-   "rel": [
-    "https://jokaim.edu.hu/cikk/nyilt-nap-a-rendorsegen",
-    "https://jokaim.edu.hu/cikk-keres.html?k=H%C3%ADrek"
-   ],
+   "rel": [],
    "okAt": "2026-12-26"
   },
   "c10": {
@@ -608,8 +605,7 @@
     "https://szentlaszlo1.hu/beiratkozas/",
     "https://szentlaszlo1.hu/tanev-rendje/"
    ],
-   "okAt": "2026-12-24",
-   "stale": "időtúllépés"
+   "okAt": "2026-12-26"
   },
   "c48": {
    "st": "aktiv",
