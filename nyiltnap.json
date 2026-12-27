@@ -1,6 +1,6 @@
 {
  "v": 1,
- "gen": "2026-12-27T11:13:44.143Z",
+ "gen": "2026-12-27T18:02:21.271Z",
  "s": {
   "c01": {
    "st": "aktiv",
@@ -62,8 +62,7 @@
     "https://csoma.edu.hu/leendo-elsosoknek-szervezett-10-12-i-nyilt-nap-programja/",
     "https://csoma.edu.hu/kozponti-felvetelivel-kapcsolatos-informaciok/"
    ],
-   "okAt": "2026-12-26",
-   "stale": "UND_ERR_CONNECT_TIMEOUT"
+   "okAt": "2026-12-27"
   },
   "c05": {
    "st": "aktiv",
@@ -107,8 +106,7 @@
    "rel": [
     "https://diadal.hu/elsosoknek/"
    ],
-   "okAt": "2026-12-26",
-   "stale": "UND_ERR_CONNECT_TIMEOUT"
+   "okAt": "2026-12-27"
   },
   "c07": {
    "st": "aktiv",
@@ -120,8 +118,7 @@
     "https://sugarsuli.edu.hu/beiratkozas/beiskolazasi-korzetunk/",
     "https://sugarsuli.edu.hu/beiratkozas/leendo-elsosoknek/"
    ],
-   "okAt": "2026-12-26",
-   "stale": "UND_ERR_CONNECT_TIMEOUT"
+   "okAt": "2026-12-27"
   },
   "c08": {
    "st": "aktiv",
@@ -160,7 +157,8 @@
     "https://jokaim.edu.hu/programok",
     "https://jokaim.edu.hu/hirek"
    ],
-   "okAt": "2026-12-27"
+   "okAt": "2026-12-27",
+   "stale": "HTTP 429"
   },
   "c10": {
    "st": "aktiv",
@@ -216,8 +214,7 @@
    "pages": 1,
    "hits": [],
    "rel": [],
-   "okAt": "2026-12-26",
-   "stale": "UND_ERR_CONNECT_TIMEOUT"
+   "okAt": "2026-12-27"
   },
   "c20": {
    "st": "aktiv",
@@ -254,8 +251,7 @@
    "rel": [
     "https://cinkota23.edu.hu/aktualis.htm"
    ],
-   "okAt": "2026-12-26",
-   "stale": "UND_ERR_CONNECT_TIMEOUT"
+   "okAt": "2026-12-27"
   },
   "c22": {
    "st": "aktiv",
@@ -285,8 +281,7 @@
     "https://www.hermanbp.edu.hu/beiratkozasi-informaciok/",
     "https://www.hermanbp.edu.hu/foglalkozasok-leendo-elsosoknek/"
    ],
-   "okAt": "2026-12-26",
-   "stale": "UND_ERR_CONNECT_TIMEOUT"
+   "okAt": "2026-12-27"
   },
   "c24": {
    "st": "aktiv",
@@ -332,8 +327,7 @@
    "pages": 9,
    "hits": [],
    "rel": [],
-   "okAt": "2026-12-26",
-   "stale": "UND_ERR_CONNECT_TIMEOUT"
+   "okAt": "2026-12-27"
   },
   "c29": {
    "st": "aktiv",
@@ -432,8 +426,7 @@
    "pages": 2,
    "hits": [],
    "rel": [],
-   "okAt": "2026-12-26",
-   "stale": "UND_ERR_CONNECT_TIMEOUT"
+   "okAt": "2026-12-27"
   },
   "c35": {
    "st": "aktiv",
@@ -541,8 +534,7 @@
     "https://fekete-bp10.edu.hu/esemeny/alsos-nyiltnap/",
     "https://fekete-bp10.edu.hu/esemeny/felsos-nyiltnap/"
    ],
-   "okAt": "2026-12-26",
-   "stale": "UND_ERR_CONNECT_TIMEOUT"
+   "okAt": "2026-12-27"
   },
   "c43": {
    "st": "aktiv",
@@ -672,8 +664,7 @@
     "https://szervatiusz.edu.hu/index.php/en-us/leendo-elsosoeknek-en-us/aktualis",
     "https://szervatiusz.edu.hu/index.php/en-us/leendo-elsosoeknek-en-us/igenyfelmero-lap"
    ],
-   "okAt": "2026-12-26",
-   "stale": "UND_ERR_CONNECT_TIMEOUT"
+   "okAt": "2026-12-27"
   },
   "c50": {
    "st": "aktiv",
@@ -906,12 +897,12 @@
   "c69": {
    "st": "aktiv",
    "url": "https://budapestschool.org/",
-   "pages": 7,
+   "pages": 6,
    "hits": [],
    "rel": [
-    "https://budapestschool.org/nyiltnapok",
     "https://budapestschool.org/oldalak/kifir-felveteli",
-    "https://budapestschool.org/blog/a-mozgas-olyan-mint-az-olvasas"
+    "https://budapestschool.org/blog/a-mozgas-olyan-mint-az-olvasas",
+    "https://budapestschool.org/blog/mit-tanuljon-egy-gyerek-ha-a-gep-mar-mindent-tud"
    ],
    "okAt": "2026-12-27"
   },
