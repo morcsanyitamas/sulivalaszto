@@ -1,6 +1,6 @@
 {
  "v": 1,
- "gen": "2026-12-31T12:26:54.582Z",
+ "gen": "2027-01-01T12:55:30.227Z",
  "s": {
   "c01": {
    "st": "aktiv",
@@ -8,7 +8,8 @@
    "pages": 3,
    "hits": [],
    "rel": [],
-   "okAt": "2026-12-31"
+   "okAt": "2026-12-31",
+   "stale": "UND_ERR_CONNECT_TIMEOUT"
   },
   "c02": {
    "st": "js",
@@ -28,7 +29,8 @@
     "https://www.kossuthiskolarakoskert.hu/wp/?cat=36",
     "https://www.kossuthiskolarakoskert.hu/wp/?tag=leendo-elsosoknek"
    ],
-   "okAt": "2026-12-31"
+   "okAt": "2026-12-31",
+   "stale": "a tartalmat JavaScript tölti be, szövegként nem olvasható"
   },
   "c04": {
    "st": "aktiv",
@@ -97,7 +99,7 @@
     "https://www.zrinyi.net/index.php?option=com_content&view=article&id=1233:felhivas-a-tankoetelesse-valo-gyermekek-iskolai-beiratasara-a-20262027-tanevre&catid=25:the-project",
     "https://www.zrinyi.net/index.php?option=com_content&view=article&id=1278:rakosmenti-beiskolazasi-forum&catid=46:leendo-elsosoknek&Itemid=58"
    ],
-   "okAt": "2026-12-31"
+   "okAt": "2027-01-01"
   },
   "c06": {
    "st": "aktiv",
@@ -107,8 +109,7 @@
    "rel": [
     "https://diadal.hu/elsosoknek/"
    ],
-   "okAt": "2026-12-30",
-   "stale": "UND_ERR_CONNECT_TIMEOUT"
+   "okAt": "2027-01-01"
   },
   "c07": {
    "st": "aktiv",
@@ -126,19 +127,19 @@
   "c08": {
    "st": "aktiv",
    "url": "https://ujlak.com/",
-   "pages": 5,
+   "pages": 6,
    "hits": [],
    "rel": [
     "https://ujlak.com/cikk/felhivas-a-tankotelesse-valo-gyermekek-iskolai-beiratasara",
     "https://ujlak.com/oko-programok",
     "https://ujlak.com/cikk/allashirdetes"
    ],
-   "okAt": "2026-12-31"
+   "okAt": "2027-01-01"
   },
   "c09": {
    "st": "aktiv",
    "url": "https://jokaim.edu.hu/",
-   "pages": 5,
+   "pages": 7,
    "hits": [
     {
      "date": "2027-01-13",
@@ -160,7 +161,7 @@
     "https://jokaim.edu.hu/cikk/nyilt-nap-a-rendorsegen",
     "https://jokaim.edu.hu/programok"
    ],
-   "okAt": "2026-12-31"
+   "okAt": "2027-01-01"
   },
   "c10": {
    "st": "aktiv",
@@ -208,7 +209,8 @@
     "https://www.palapostol.hu/hirek/iskolahivogato-foglalkozasok-2027/",
     "https://www.palapostol.hu/hirek/"
    ],
-   "okAt": "2026-12-31"
+   "okAt": "2026-12-31",
+   "stale": "a tartalmat JavaScript tölti be, szövegként nem olvasható"
   },
   "c11": {
    "st": "aktiv",
@@ -227,16 +229,9 @@
     {
      "date": "2027-03-03",
      "time": "08:00",
-     "text": "…t Online beiratkozás Személyes beiratkozás « Összes Események Nyílt nap leendő elsős szülők részére 2027.03.03. @ 08:00 - 12:00 « Aranyos Percek ovisoknak: farsang Aranyos Percek ovisoknak: tavaszi zsongás » + Google Naptár + iCal Exportálás Részlete…",
+     "text": "…t Online beiratkozás Személyes beiratkozás « Összes Események Nyílt nap leendő elsős szülők részére március 3. @ 08:00 - 12:00 « Aranyos Percek ovisoknak: farsang Aranyos Percek ovisoknak: tavaszi zsongás » + Google Naptár + iCal Exportálás Részlete…",
      "url": "https://bekecs78.hu/index.php/event/nyilt-nap-leendo-elsos-szulok-reszere/",
      "found": "2026-12-08"
-    },
-    {
-     "date": "2027-04-13",
-     "time": null,
-     "text": "…17:15 Aranyos Percek ovisoknak: farsang márc 3 08:00 - 12:00 Nyílt nap leendő elsős szülők részére ápr 13 16:15 - 17:15 Aranyos Percek ovisoknak: tavaszi zsongás View More Budapest XVI. Kerületi Arany János Általános Iskola © 2026. Minden jog fe…",
-     "url": "https://bekecs78.hu/",
-     "found": "2026-12-12"
     }
    ],
    "rel": [
@@ -244,7 +239,7 @@
     "https://bekecs78.hu/index.php/tovabbtanulas/felveteli-tajekoztato-8-evfolyam/",
     "https://bekecs78.hu/index.php/2026/11/11/aranykaland-iskolaismerkedo-foglalkozasok/"
    ],
-   "okAt": "2026-12-31"
+   "okAt": "2027-01-01"
   },
   "c21": {
    "st": "aktiv",
@@ -265,7 +260,7 @@
    "rel": [
     "https://www.centi.hu/var-az-iskola/"
    ],
-   "okAt": "2026-12-31"
+   "okAt": "2027-01-01"
   },
   "c23": {
    "st": "aktiv",
@@ -296,9 +291,9 @@
    "rel": [
     "https://jokai16.hu/leendo-elsosoknek/",
     "https://jokai16.hu/naptar/",
-    "https://jokai16.hu/naptar/action~oneday/exact_date~21-12-2026/"
+    "https://jokai16.hu/naptar/action~oneday/exact_date~8-1-2027/"
    ],
-   "okAt": "2026-12-31"
+   "okAt": "2027-01-01"
   },
   "c25": {
    "st": "aktiv",
@@ -306,7 +301,8 @@
    "pages": 11,
    "hits": [],
    "rel": [],
-   "okAt": "2026-12-31"
+   "okAt": "2026-12-31",
+   "stale": "a tartalmat JavaScript tölti be, szövegként nem olvasható"
   },
   "c26": {
    "st": "aktiv",
@@ -316,7 +312,7 @@
    "rel": [
     "https://www.lemhenyi16.hu/index.php/hu/beiratkozas/nyilatkozatok-letoltese"
    ],
-   "okAt": "2026-12-31"
+   "okAt": "2027-01-01"
   },
   "c27": {
    "st": "aktiv",
@@ -324,7 +320,8 @@
    "pages": 9,
    "hits": [],
    "rel": [],
-   "okAt": "2026-12-31"
+   "okAt": "2026-12-31",
+   "stale": "a tartalmat JavaScript tölti be, szövegként nem olvasható"
   },
   "c28": {
    "st": "aktiv",
@@ -343,7 +340,7 @@
    "rel": [
     "https://www.szgyaiskola.hu/beiratkozas.html"
    ],
-   "okAt": "2026-12-31"
+   "okAt": "2027-01-01"
   },
   "c30": {
    "st": "aktiv",
@@ -384,7 +381,8 @@
     "https://tancsics16.hu/blog/",
     "https://tancsics16.hu/esemenyek/"
    ],
-   "okAt": "2026-12-31"
+   "okAt": "2026-12-31",
+   "stale": "a tartalmat JavaScript tölti be, szövegként nem olvasható"
   },
   "c31": {
    "st": "aktiv",
@@ -396,7 +394,7 @@
     "https://www.neriiskola.hu/category/okoiskolai-hirek/",
     "https://www.neriiskola.hu/category/hirek/"
    ],
-   "okAt": "2026-12-31"
+   "okAt": "2027-01-01"
   },
   "c32": {
    "st": "js",
@@ -424,7 +422,7 @@
     "https://www.mullergyorgyiskola.hu/index.php/gyermekfelvetel/iskola",
     "https://www.mullergyorgyiskola.hu/index.php/ovoda/ovodai-gyermekfelvetel"
    ],
-   "okAt": "2026-12-31"
+   "okAt": "2027-01-01"
   },
   "c34": {
    "st": "aktiv",
@@ -432,7 +430,8 @@
    "pages": 2,
    "hits": [],
    "rel": [],
-   "okAt": "2026-12-31"
+   "okAt": "2026-12-31",
+   "stale": "UND_ERR_CONNECT_TIMEOUT"
   },
   "c35": {
    "st": "aktiv",
@@ -457,7 +456,8 @@
    "rel": [
     "https://www.waldorfsuli.hu/kozosseg/esemenyek/?id=404"
    ],
-   "okAt": "2026-12-31"
+   "okAt": "2026-12-31",
+   "stale": "a tartalmat JavaScript tölti be, szövegként nem olvasható"
   },
   "c40": {
    "st": "aktiv",
@@ -491,7 +491,7 @@
     "http://www.kereszturysuli.shp.hu/hpc/web.php?azonosito=kereszturysuli&oldalkod=hirdetesek_2mtr",
     "http://www.kereszturysuli.shp.hu/hpc/web.php?azonosito=kereszturysuli&oldalkod=programok_PoS6"
    ],
-   "okAt": "2026-12-31"
+   "okAt": "2027-01-01"
   },
   "c41": {
    "st": "aktiv",
@@ -499,7 +499,7 @@
    "pages": 1,
    "hits": [],
    "rel": [],
-   "okAt": "2026-12-31"
+   "okAt": "2027-01-01"
   },
   "c42": {
    "st": "aktiv",
@@ -568,7 +568,8 @@
     "https://www.szechenyibp10.hu/2026/12/nyilt-nap/",
     "https://www.szechenyibp10.hu/2026/11/iskolakostolgato/"
    ],
-   "okAt": "2026-12-31"
+   "okAt": "2026-12-31",
+   "stale": "a tartalmat JavaScript tölti be, szövegként nem olvasható"
   },
   "c44": {
    "st": "aktiv",
@@ -580,7 +581,7 @@
     "https://harmat88.hu/nyilt-orak-also-tagozatos-tanuloink-szulei-reszere/",
     "https://harmat88.hu/hirek/"
    ],
-   "okAt": "2026-12-31"
+   "okAt": "2027-01-01"
   },
   "c45": {
    "st": "aktiv",
@@ -592,7 +593,7 @@
     "https://www.kadasuli.hu/iskolankrol/esemenynaptar",
     "https://www.kadasuli.hu/index.php/iskolankrol/esemenynaptar"
    ],
-   "okAt": "2026-12-31"
+   "okAt": "2027-01-01"
   },
   "c46": {
    "st": "aktiv",
@@ -631,7 +632,8 @@
     "https://szentlaszlo1.hu/leendo-elsosoknek/",
     "https://szentlaszlo1.hu/beiratkozas/"
    ],
-   "okAt": "2026-12-31"
+   "okAt": "2026-12-31",
+   "stale": "HTTP 429"
   },
   "c48": {
    "st": "aktiv",
@@ -643,7 +645,8 @@
     "https://www.bem-iskola.hu/index.php/sulicsengo-mobil",
     "https://www.bem-iskola.hu/index.php"
    ],
-   "okAt": "2026-12-31"
+   "okAt": "2026-12-31",
+   "stale": "a tartalmat JavaScript tölti be, szövegként nem olvasható"
   },
   "c49": {
    "st": "aktiv",
@@ -697,7 +700,8 @@
     "https://ulloiiskola.hu/beiskolazas/?",
     "https://ulloiiskola.hu/?"
    ],
-   "okAt": "2026-12-31"
+   "okAt": "2026-12-31",
+   "stale": "a tartalmat JavaScript tölti be, szövegként nem olvasható"
   },
   "c51": {
    "st": "nincs",
@@ -713,7 +717,8 @@
    "pages": 2,
    "hits": [],
    "rel": [],
-   "okAt": "2026-12-31"
+   "okAt": "2026-12-31",
+   "stale": "a tartalmat JavaScript tölti be, szövegként nem olvasható"
   },
   "c53": {
    "st": "aktiv",
@@ -740,7 +745,7 @@
     "https://pannonhalmi-bela.baptistaoktatas.hu/beiskolazasi-programok-leendo-elsosoknek",
     "https://pannonhalmi-bela.baptistaoktatas.hu/beiratkozashoz-szukseges-dokumentumok"
    ],
-   "okAt": "2026-12-31"
+   "okAt": "2027-01-01"
   },
   "c54": {
    "st": "aktiv",
@@ -781,7 +786,7 @@
     "https://christophoruswaldorf.hu/iskola/altalanos-iskola-nyilt-alkalmak/",
     "https://christophoruswaldorf.hu/iskola/jelentkezes/elsos-jelentkezes/"
    ],
-   "okAt": "2026-12-31"
+   "okAt": "2027-01-01"
   },
   "c55": {
    "st": "aktiv",
@@ -791,7 +796,8 @@
    "rel": [
     "http://kreativiskola.eu/hu_hu/jelentkezes-es-beiratkozas/"
    ],
-   "okAt": "2026-12-31"
+   "okAt": "2026-12-31",
+   "stale": "a tartalmat JavaScript tölti be, szövegként nem olvasható"
   },
   "c60": {
    "st": "aktiv",
@@ -799,7 +805,7 @@
    "pages": 1,
    "hits": [],
    "rel": [],
-   "okAt": "2026-12-31"
+   "okAt": "2027-01-01"
   },
   "c61": {
    "st": "aktiv",
@@ -807,7 +813,7 @@
    "pages": 1,
    "hits": [],
    "rel": [],
-   "okAt": "2026-12-31"
+   "okAt": "2027-01-01"
   },
   "c62": {
    "st": "aktiv",
@@ -815,7 +821,7 @@
    "pages": 3,
    "hits": [],
    "rel": [],
-   "okAt": "2026-12-31"
+   "okAt": "2027-01-01"
   },
   "c63": {
    "st": "aktiv",
@@ -840,7 +846,8 @@
    "rel": [
     "https://laky.ecser.hu/kategoria/lakyhirek/"
    ],
-   "okAt": "2026-12-31"
+   "okAt": "2026-12-31",
+   "stale": "a tartalmat JavaScript tölti be, szövegként nem olvasható"
   },
   "c64": {
    "st": "aktiv",
@@ -848,7 +855,8 @@
    "pages": 6,
    "hits": [],
    "rel": [],
-   "okAt": "2026-12-31"
+   "okAt": "2026-12-31",
+   "stale": "a tartalmat JavaScript tölti be, szövegként nem olvasható"
   },
   "c65": {
    "st": "aktiv",
@@ -856,7 +864,8 @@
    "pages": 5,
    "hits": [],
    "rel": [],
-   "okAt": "2026-12-31"
+   "okAt": "2026-12-31",
+   "stale": "a tartalmat JavaScript tölti be, szövegként nem olvasható"
   },
   "c66": {
    "st": "aktiv",
@@ -864,7 +873,8 @@
    "pages": 7,
    "hits": [],
    "rel": [],
-   "okAt": "2026-12-31"
+   "okAt": "2026-12-31",
+   "stale": "a tartalmat JavaScript tölti be, szövegként nem olvasható"
   },
   "c67": {
    "st": "aktiv",
@@ -872,7 +882,8 @@
    "pages": 11,
    "hits": [],
    "rel": [],
-   "okAt": "2026-12-31"
+   "okAt": "2026-12-31",
+   "stale": "a tartalmat JavaScript tölti be, szövegként nem olvasható"
   },
   "c68": {
    "st": "aktiv",
@@ -899,7 +910,8 @@
     "https://petofivecses.hu/beiratkozas-leendo-elsosoknek/",
     "https://petofivecses.hu/kozepiskolai-felveteli/"
    ],
-   "okAt": "2026-12-31"
+   "okAt": "2026-12-31",
+   "stale": "a tartalmat JavaScript tölti be, szövegként nem olvasható"
   },
   "c69": {
    "st": "aktiv",
@@ -911,7 +923,7 @@
     "https://budapestschool.org/oldalak/kifir-felveteli",
     "https://budapestschool.org/blog/megepitettuk-a-kezmosokat-aztan-megnyertuk-a-pert"
    ],
-   "okAt": "2026-12-31"
+   "okAt": "2027-01-01"
   },
   "c70": {
    "st": "aktiv",
@@ -921,7 +933,7 @@
    "rel": [
     "https://kandosuli.hu/blog/2026/05/06/leendo-elsos-diakjaink/"
    ],
-   "okAt": "2026-12-31"
+   "okAt": "2027-01-01"
   },
   "c71": {
    "st": "aktiv",
@@ -929,7 +941,8 @@
    "pages": 5,
    "hits": [],
    "rel": [],
-   "okAt": "2026-12-31"
+   "okAt": "2026-12-31",
+   "stale": "a tartalmat JavaScript tölti be, szövegként nem olvasható"
   },
   "c72": {
    "st": "aktiv",
@@ -939,7 +952,7 @@
    "rel": [
     "https://www.csillagkapu.suli.hu/esemenyek/"
    ],
-   "okAt": "2026-12-31"
+   "okAt": "2027-01-01"
   },
   "c73": {
    "st": "aktiv",
@@ -949,7 +962,7 @@
    "rel": [
     "https://www.gyermekekhaza.hu/felveteli/gimnazium/"
    ],
-   "okAt": "2026-12-31"
+   "okAt": "2027-01-01"
   }
  }
 }
